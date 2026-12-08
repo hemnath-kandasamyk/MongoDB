@@ -1,4 +1,4 @@
-<center> <b>MongoDB Element & Type Practice</b></center>
+# MongoDB Element & Type Practice
 
 <hr>
 
